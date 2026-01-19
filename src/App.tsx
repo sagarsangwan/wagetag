@@ -1,7 +1,12 @@
-import { ComponentExample } from "@/components/component-example";
+'use client'
 
-export function App() {
-return <ComponentExample />;
+import { WageTagPopup } from './components/wage-tag-popup'
+
+export default function App() {
+  
+  return (
+    
+    <WageTagPopup/>
+    
+  )
 }
-
-export default App;

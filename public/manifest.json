@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Wage Tag",
+  "version": "1.0",
+  "description": "See the price in hours, not rupees. (The Utility angle)",
+  "action": {
+    "default_popup": "index.html"
+  },
+  "permissions": ["storage"]
+}
